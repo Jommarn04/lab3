@@ -12,7 +12,7 @@ let tasks = [
 
 
 app.get('/api/health', (req, res) => {
-    res.json({ status: 'OK', student_id: '6840202250' });
+    res.json({ status: 'ACTIVE_MAIN', student_id: '6840202250' });
 });
 
 app.get('/api/tasks', (req, res) => {
